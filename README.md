@@ -49,7 +49,7 @@ Students, writers and developers are the core audience, and the extension fits a
 This extension covers Google Docs and nothing else. It will not darken Gmail, Sheets or the rest of the web, and it is a theme, not a productivity tool. If you want one dark setting for everything on screen, use the one built into your operating system. It covers every app, while this extension covers one. It also cannot change how Docs looks on your phone, because this is a Chrome extension.
 
 <p align="center">
-  <img src="screenshots/google-doc-dark-mode-before-after.png" alt="Google doc dark mode compared with the default white page">
+  <img src="google-doc-dark-mode-before-after.png" alt="Google doc dark mode compared with the default white page">
 </p>
 <!-- СКРИН: один и тот же документ в двух видах: стандартная белая тема и тёмная, кадры до/после -->
 
