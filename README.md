@@ -7,7 +7,7 @@ Google Docs Dark Mode is a Chrome extension that switches the Docs editor to a d
 > **📦 Install Google Docs Dark Mode — Night Theme from Chrome Web Store** — free, one click, no sign-up: https://chromewebstore.google.com/detail/omjamankhcaffpjnaclikhdjopjphkgi
 
 <p align="center">
-  <img src="google-docs-dark-mode-document.png" alt="Google Docs Dark Mode applied to a long document">
+  <img src="dark-mode-document.png" alt="Google Docs Dark Mode applied to a long document">
 </p>
 
 ## What it does
@@ -25,7 +25,7 @@ Install the extension and open Google Docs. That is the whole setup. The theme a
 The extension is small, 149 KiB in total, and it only changes the visual appearance of Google Docs. Nothing inside your documents is touched, and nothing is sent anywhere while you edit. Performance stays where it was, since theming happens locally in your browser.
 
 <p align="center">
-  <img src="screenshots/dark-mode-for-google-docs-extension-toolbar.png" alt="Dark mode for Google Docs extension toggled from the toolbar">
+  <img src="dark-mode-for-google-docs.png" alt="Dark mode for Google Docs extension toggled from the toolbar">
 </p>
 <!-- СКРИН: иконка расширения на панели инструментов Chrome в момент переключения темы -->
 
