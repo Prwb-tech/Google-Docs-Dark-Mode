@@ -2,76 +2,112 @@
 
 ![Version](https://img.shields.io/chrome-web-store/v/omjamankhcaffpjnaclikhdjopjphkgi) ![Users](https://img.shields.io/chrome-web-store/users/omjamankhcaffpjnaclikhdjopjphkgi) ![Rating](https://img.shields.io/chrome-web-store/rating/omjamankhcaffpjnaclikhdjopjphkgi) ![Free](https://img.shields.io/badge/free-no%20account-green)
 
-Google Docs Dark Mode is a Chrome extension that switches the Docs editor to a dark theme the moment you open a document. It was built for people who work after sunset and are tired of one white page in a dark room. One click on the toolbar brings the standard look back.
+Google Docs Dark Mode is a free Chrome extension that turns the Docs editor dark as soon as you open a document. It gives you dark mode for Google Docs on a computer, with no account and no settings to configure. One click on the toolbar icon brings back the standard look.
 
-> **📦 Install Google Docs Dark Mode — Night Theme from Chrome Web Store** — free, one click, no sign-up: https://chromewebstore.google.com/detail/omjamankhcaffpjnaclikhdjopjphkgi
+> **📦 [Install Google Docs Dark Mode from the Chrome Web Store](https://chromewebstore.google.com/detail/omjamankhcaffpjnaclikhdjopjphkgi)** (free, no sign-up)
 
 <p align="center">
   <img src="dark-mode-document.png" alt="Google Docs Dark Mode applied to a long document">
 </p>
 
-## What it does
+## Does Google Docs have a dark mode?
 
-The default Docs page stays white no matter how dark the room is. Dimming the monitor helps partly and washes out everything else on screen. This extension gives the editor a deep dark background with readable text instead. The page stops glowing.
+The Google Docs apps for Android, iPhone and iPad have a built-in dark theme. [Google's help page on Dark theme](https://support.google.com/docs/answer/9955476) describes it for those mobile apps and gives no steps for a computer (checked in December 2026).
 
-Every document you open comes up dark on its own. No menu to find, no setting to flip. The toolbar icon switches back to the standard look whenever you need it, for example before a screen share. Eye strain after sunset is the problem this solves, and the theme handles it without touching what is inside the document.
+On Android, open the Docs app, tap **Menu**, then **Settings**, **Choose theme** and **Dark**.
 
-The theme is built for night work, when a white page acts like a lamp in a dark room. Eye strain follows, and no monitor setting fixes the page itself. A dark editor with readable text does.
+On a computer you have these options:
 
-## How it works
+| Method | What changes | Keep in mind |
+|---|---|---|
+| This extension | How the Docs editor looks in your Chrome | Works in Google Docs only |
+| Page color (**File > Page setup**) | The color of the document itself | Everyone who opens the document sees it |
+| Chrome's experimental Auto Dark Mode flag (`chrome://flags`) | Websites across the browser | It is experimental and results vary |
 
-Install the extension and open Google Docs. That is the whole setup. The theme applies to every document automatically, with no account and no configuration. Even the first document opens dark, because there is nothing to enable.
+Choose the extension if you want a dark editor for yourself while the document stays the same for your co-authors.
 
-The extension is small, 149 KiB in total, and it only changes the visual appearance of Google Docs. Nothing inside your documents is touched, and nothing is sent anywhere while you edit. Performance stays where it was, since theming happens locally in your browser.
+## How to make Google Docs dark mode in Chrome
+
+1. Open the [extension page in the Chrome Web Store](https://chromewebstore.google.com/detail/omjamankhcaffpjnaclikhdjopjphkgi).
+2. Click **Add to Chrome**.
+3. Open any document in Google Docs.
+
+The dark theme applies automatically to every document, including the first one you open. To switch back, for example before a screen share, click the extension icon in the toolbar.
 
 <p align="center">
   <img src="dark-mode-for-google-docs.png" alt="Dark mode for Google Docs extension toggled from the toolbar">
 </p>
-<!-- СКРИН: иконка расширения на панели инструментов Chrome в момент переключения темы -->
 
-## Features
+## Why use a dark theme for Google Docs at night
 
-- Automatic dark theme on every document you open
-- One-click toggle from the toolbar icon
+The default page in Docs is white. In a dark room it can feel like a lamp pointed at you, and lowering the monitor brightness also dims everything else on screen. This night mode changes the editor itself: you get a deep dark background with readable text, which many people find more comfortable for evening work.
+
+## Google Docs dark theme features
+
+- Turns on automatically in every document
+- Switches off and on with one click on the toolbar icon
 - Deep dark background with readable text
-- Reduces eye strain during night work
-- No account or setup needed
-- Lightweight: the whole extension is 149 KiB
 - Interface localized into 52 languages
-- Changes appearance only; document content is untouched
+- Small download of 149 KiB
+- Changes appearance only, so your text and formatting stay as they were
 
 ## Who it's for
 
-Students, writers and developers are the core audience, and the extension fits anyone else who edits documents in the evening. If you searched for a dark mode for Google Docs because the white page hurts after a full day at the screen, the install takes under a minute. Long editing sessions benefit most, since the page stays dark from the first line to the last. Developers who keep Docs open next to dark terminals get one less bright tab, and the interface is translated into 52 languages, so the same steps work for colleagues abroad.
+The extension is made for students, writers, developers and anyone else who edits documents in the evening. It helps most during long sessions, since the page stays dark from the first line to the last. If you keep Docs open next to a dark terminal or code editor, you get one less bright tab.
 
 ## Who should skip it
 
-This extension covers Google Docs and nothing else. It will not darken Gmail, Sheets or the rest of the web, and it is a theme, not a productivity tool. If you want one dark setting for everything on screen, use the one built into your operating system. It covers every app, while this extension covers one. It also cannot change how Docs looks on your phone, because this is a Chrome extension.
+This extension covers Google Docs only. It will not darken Gmail, Sheets or other websites. It is a Chrome extension, so it cannot change how Docs looks on your phone. If you want one dark setting for everything, start with the dark theme in your operating system and check which of your apps and sites follow it.
 
 <p align="center">
   <img src="google-doc-dark-mode-before-after.png" alt="Google doc dark mode compared with the default white page">
 </p>
-<!-- СКРИН: один и тот же документ в двух видах: стандартная белая тема и тёмная, кадры до/после -->
 
 ## FAQ
 
-**How to make Google Docs dark mode?**
-Install the extension from the Chrome Web Store and open any document. The theme applies on its own, and the toolbar icon switches back to the standard look when needed. There is nothing to enable or configure.
+<details open>
+<summary><h3>Is Google Docs Dark Mode free?</h3></summary>
 
-**Does it change my documents?**
-No. The extension only changes the visual appearance of Google Docs in your browser. Document content and formatting stay exactly as they were. The theme changes colors on screen, nothing else.
+Yes. It is free and does not ask you to sign up.
 
-**Will it slow Docs down?**
-The extension weighs 149 KiB and only adjusts styling, so documents open the same way they did before it was installed.
+</details>
+
+<details>
+<summary><h3>Does it change my documents or what co-authors see?</h3></summary>
+
+No. It only changes the colors in your own browser. The document content and formatting stay the same, and other people see it as before.
+
+</details>
+
+<details>
+<summary><h3>How do I turn dark mode off?</h3></summary>
+
+Click the extension icon in the Chrome toolbar. Click it again to return to the dark theme.
+
+</details>
+
+<details>
+<summary><h3>Does it work on a phone?</h3></summary>
+
+No. On Android, iPhone and iPad, use the dark theme built into the Google Docs app.
+
+</details>
+
+<details>
+<summary><h3>Will it slow Google Docs down?</h3></summary>
+
+The extension only adjusts styling, and it is a 149 KiB download.
+
+</details>
 
 ## Privacy
 
-Nothing gets read, and nothing gets sent. Documents and personal data are never collected, and there is no account to create. Theming happens locally in your browser, so the extension has no reason to reach any server. The same rules apply to every document you open. The privacy page linked below has the details.
+The extension does not collect your documents or personal data, and it sends nothing anywhere while you edit. Theming happens locally in your browser. Read the [privacy policy](https://anastasialekasova-hub.github.io/googledocsdarkmode-pages/privacy/) for details.
 
 ## Links
 
-- **Install** — Chrome Web Store: https://chromewebstore.google.com/detail/omjamankhcaffpjnaclikhdjopjphkgi — free, one click, no sign-up.
-- **Privacy** — what Google Docs Dark Mode — Night Theme does and doesn't collect: https://anastasialekasova-hub.github.io/googledocsdarkmode-pages/privacy/
-- **More free tools** — [pinwisp.com](https://pinwisp.com) — other small, useful utilities from the same developer.
+- [Google Docs Dark Mode in the Chrome Web Store](https://chromewebstore.google.com/detail/omjamankhcaffpjnaclikhdjopjphkgi)
+- [Privacy policy](https://anastasialekasova-hub.github.io/googledocsdarkmode-pages/privacy/)
+- [pinwisp.com](https://pinwisp.com): more small free tools from the same developer
 
-If Google Docs Dark Mode helped you work without the glare, a short review on the store page helps the next user find it faster than any store search.
+If the extension helped you work without the glare, a short review on the store page helps other people decide whether to try it.
