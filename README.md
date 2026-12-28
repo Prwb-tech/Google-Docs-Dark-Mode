@@ -64,40 +64,36 @@ This extension covers Google Docs only. It will not darken Gmail, Sheets or othe
 </p>
 
 ## FAQ
-
+ 
 <details open>
-<summary><h3>Is Google Docs Dark Mode free?</h3></summary>
-
+<summary><b>Is Google Docs Dark Mode free?</b></summary>
+ 
 Yes. It is free and does not ask you to sign up.
-
+ 
 </details>
-
 <details>
-<summary><h3>Does it change my documents or what co-authors see?</h3></summary>
-
+<summary><b>Does it change my documents or what co-authors see?</b></summary>
+ 
 No. It only changes the colors in your own browser. The document content and formatting stay the same, and other people see it as before.
-
+ 
 </details>
-
 <details>
-<summary><h3>How do I turn dark mode off?</h3></summary>
-
+<summary><b>How do I turn dark mode off?</b></summary>
+ 
 Click the extension icon in the Chrome toolbar. Click it again to return to the dark theme.
-
+ 
 </details>
-
 <details>
-<summary><h3>Does it work on a phone?</h3></summary>
-
+<summary><b>Does it work on a phone?</b></summary>
+ 
 No. On Android, iPhone and iPad, use the dark theme built into the Google Docs app.
-
+ 
 </details>
-
 <details>
-<summary><h3>Will it slow Google Docs down?</h3></summary>
-
+<summary><b>Will it slow Google Docs down?</b></summary>
+ 
 The extension only adjusts styling, and it is a 149 KiB download.
-
+ 
 </details>
 
 ## Privacy
